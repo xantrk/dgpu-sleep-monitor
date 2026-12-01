@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -377,7 +378,7 @@ PluginComponent {
             id: contentRow; spacing: Theme.spacingXS
             anchors.verticalCenter: parent.verticalCenter
 
-            // DankIcon {
+            // DIcon {
             //     name: root.hasBattery ? root.batteryIconName : "cpu"
             //     size: Theme.iconSizeSmall
             //     color: root.hasBattery
@@ -386,7 +387,7 @@ PluginComponent {
             //     anchors.verticalCenter: parent.verticalCenter
             // }
 
-            DankIcon {
+            DIcon {
                 name: root.gpuIconName
                 size: Theme.iconSizeSmall
                 color: root.dgpuColor
@@ -426,7 +427,7 @@ PluginComponent {
             anchors.horizontalCenter: parent.horizontalCenter
             anchors.verticalCenter: parent.verticalCenter
 
-            DankIcon {
+            DIcon {
                 name: root.hasBattery ? root.batteryIconName : "cpu"
                 size: Theme.iconSizeSmall
                 color: root.hasBattery
@@ -512,7 +513,7 @@ PluginComponent {
                             height: 48
                             spacing: Theme.spacingM
 
-                            DankIcon {
+                            DIcon {
                                 name: root.batteryIconName
                                 size: Theme.iconSizeLarge
                                 color: root.batteryIconColor
@@ -556,7 +557,7 @@ PluginComponent {
                                 color: closeArea.containsMouse ? Theme.errorHover : "transparent"
                                 anchors.verticalCenter: parent.verticalCenter
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "close"
                                     size: Theme.iconSize - 4
@@ -664,7 +665,7 @@ PluginComponent {
                             width: parent.width
                             spacing: Theme.spacingM
 
-                            DankIcon {
+                            DIcon {
                                 name: "developer_board"
                                 size: Theme.iconSizeLarge
                                 color: root.dgpuColor
@@ -805,7 +806,7 @@ PluginComponent {
                             width: parent.width
                             height: sgfxButtons.height * sgfxButtons.scale
 
-                            DankButtonGroup {
+                            DButtonGroup {
                                 id: sgfxButtons
                                 property var modeModel: root.supportedSupergfxctlModes.length > 0 ? root.supportedSupergfxctlModes : ["Integrated", "Hybrid", "Performance"]
                                 property int currentModeIndex: modeModel.indexOf(popup.sgfxMode)
@@ -847,7 +848,7 @@ PluginComponent {
                             width: parent.width
                             height: cwButtons.height * cwButtons.scale
 
-                            DankButtonGroup {
+                            DButtonGroup {
                                 id: cwButtons
                                 property var modeModel: root.supportedCardwireModes.length > 0 ? root.supportedCardwireModes : ["integrated", "hybrid"]
                                 property int currentModeIndex: modeModel.indexOf(popup.cwMode)

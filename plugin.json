@@ -3,6 +3,7 @@
   "name": "dGPU Sleep Monitor",
   "description": "Monitor dGPU power state (D0, D3cold) and optionally display battery wattage with toggles for cardwire and/or supergfxctl mode switching.",
   "version": "0.1.0",
+  "requires_dms": ">=2.0.0",
   "author": "xantrk",
   "icon": "bolt",
   "component": "./dgpuWidget.qml",
